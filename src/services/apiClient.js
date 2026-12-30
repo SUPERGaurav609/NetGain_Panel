@@ -2,8 +2,11 @@ const isLocalhost =
   typeof window !== 'undefined' &&
   /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname)
 
+const envApiUrl = (import.meta.env.VITE_API_URL || '').trim()
 const BASE_URL =
-  import.meta.env.VITE_API_URL || (isLocalhost ? 'http://localhost:5000/api' : '/api')
+  !isLocalhost && (!envApiUrl || /localhost|127\.0\.0\.1/i.test(envApiUrl))
+    ? '/api'
+    : envApiUrl || 'http://localhost:5000/api'
 
 export async function apiRequest(endpoint, { method = 'GET', body, token } = {}) {
   const headers = {
