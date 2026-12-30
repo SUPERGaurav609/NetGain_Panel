@@ -3,7 +3,12 @@ import { Skeleton } from '../../components/common/Skeleton'
 import { useAppData } from '../../hooks/useAppData'
 import { getMemberReferralsApi } from '../../services/memberService'
 
-const WEBSITE_URL = (import.meta.env.VITE_WEBSITE_URL || 'http://localhost:5174').replace(/\/+$/, '')
+const isLocalhost =
+  typeof window !== 'undefined' && /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname)
+const WEBSITE_URL = (
+  import.meta.env.VITE_WEBSITE_URL ||
+  (isLocalhost ? 'http://localhost:5174' : 'https://net-gain-website.vercel.app')
+).replace(/\/+$/, '')
 
 export default function MemberReferralsPage() {
   const { currentMember, session } = useAppData()

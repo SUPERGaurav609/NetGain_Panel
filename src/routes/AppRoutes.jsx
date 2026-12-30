@@ -38,7 +38,10 @@ import MemberWalletPage from '../pages/member/MemberWalletPage'
 import MemberWithdrawalsPage from '../pages/member/MemberWithdrawalsPage'
 
 function resolveWebsiteUrl() {
-  const configured = (import.meta.env.VITE_WEBSITE_URL || 'http://localhost:5174').replace(/\/+$/, '')
+  const isLocal =
+    typeof window !== 'undefined' && /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname)
+  const fallback = isLocal ? 'http://localhost:5174' : 'https://net-gain-website.vercel.app'
+  const configured = (import.meta.env.VITE_WEBSITE_URL || fallback).replace(/\/+$/, '')
   if (typeof window !== 'undefined' && configured === window.location.origin) {
     if (window.location.port === '5174') return `${window.location.protocol}//${window.location.hostname}:5173`
     if (window.location.port === '5173') return `${window.location.protocol}//${window.location.hostname}:5174`
