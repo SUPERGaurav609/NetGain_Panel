@@ -90,7 +90,7 @@ export default function MemberSidebar({ isOpen, onClose, onRequestLogout }) {
               to={item.path}
               onClick={onClose}
               className={({ isActive }) =>
-                `flex w-full items-center gap-2.5 rounded-xl px-3 py-2 text-left text-[12.5px] transition ${
+                `flex w-full items-center gap-2.5 rounded-xl px-3 py-2 text-left text-[14px] transition ${
                   isActive
                     ? 'bg-gradient-to-r from-[#f8d568] via-[#eab308] to-[#b47b14] font-semibold text-[#061233] shadow-[0_4px_14px_rgba(234,179,8,0.3)]'
                     : 'font-normal text-slate-200/85 hover:bg-sky-400/10 hover:text-white'

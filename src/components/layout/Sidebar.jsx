@@ -150,7 +150,7 @@ export default function Sidebar({ isOpen, onClose }) {
               to={item.path}
               onClick={onClose}
               className={({ isActive }) =>
-                `flex w-full items-center gap-2.5 rounded-xl px-3.5 py-2 text-left text-[13px] transition ${
+                `flex w-full items-center gap-2.5 rounded-xl px-3.5 py-2 text-left text-[14.5px] transition ${
                   isActive
                     ? 'bg-gradient-to-r from-[#f8d568] via-[#eab308] to-[#b47b14] font-semibold text-[#061233] shadow-[0_4px_16px_rgba(234,179,8,0.32)]'
                     : 'font-normal text-slate-200/85 hover:bg-sky-400/10 hover:text-white'
