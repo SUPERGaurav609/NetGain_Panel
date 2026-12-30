@@ -25,6 +25,15 @@
     caret-color: #ffffff;
     transition: background-color 9999s ease-in-out 0s;
   }
+
+  input.light-autofill:-webkit-autofill,
+  input.light-autofill:-webkit-autofill:hover,
+  input.light-autofill:-webkit-autofill:focus,
+  input.light-autofill:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #f8fafc inset !important;
+    -webkit-text-fill-color: #1e293b !important;
+    caret-color: #1e293b;
+  }
 }
 
 /* Subtle dark scrollbar for internal panels */

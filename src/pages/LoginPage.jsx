@@ -163,7 +163,7 @@ export default function LoginPage({ onSuperAdminLogin }) {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Admin Email Address"
                   autoComplete="email"
-                  className="h-full w-full bg-transparent text-[13.5px] text-slate-800 placeholder:text-slate-400 focus:outline-none"
+                  className="light-autofill h-full w-full bg-transparent text-[13.5px] text-slate-800 placeholder:text-slate-400 focus:outline-none"
                 />
               </div>
             </div>
@@ -183,7 +183,7 @@ export default function LoginPage({ onSuperAdminLogin }) {
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Enter your password"
                   autoComplete="current-password"
-                  className="h-full w-full bg-transparent text-[13.5px] text-slate-800 placeholder:text-slate-400 focus:outline-none"
+                  className="light-autofill h-full w-full bg-transparent text-[13.5px] text-slate-800 placeholder:text-slate-400 focus:outline-none"
                 />
                 <button
                   type="button"
